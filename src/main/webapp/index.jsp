@@ -168,6 +168,79 @@ footer{padding:55px 0 24px}
 @media(max-width:390px){.brand{font-size:19px}.hero h1{font-size:42px}.photo{height:155px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 
+
+/* NexusShop dark theme polish — placed after the storefront skin to keep all components in sync. */
+html[data-theme="dark"]{
+ color-scheme:dark;
+ --ink:#f1f4f7;--muted:#a6b0bd;--paper:#10151c;--line:#2b3542;
+ --brand:#f07b62;--brand2:#d9634c;--shadow:0 18px 48px rgba(0,0,0,.32);
+}
+html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}
+html[data-theme="dark"] .announcement{background:#090d12;color:#e9edf2}
+html[data-theme="dark"] header{background:rgba(16,21,28,.94);border-color:#ffffff12}
+html[data-theme="dark"] nav{color:#c0c8d2}
+html[data-theme="dark"] nav a:hover,html[data-theme="dark"] .link{color:#ff9a82}
+html[data-theme="dark"] .search,
+html[data-theme="dark"] .icon-btn,
+html[data-theme="dark"] .category,
+html[data-theme="dark"] .product,
+html[data-theme="dark"] .review,
+html[data-theme="dark"] .filter,
+html[data-theme="dark"] .sort{
+ background:#1a222d;color:var(--ink);border-color:#303b49;
+}
+html[data-theme="dark"] .search input{color:var(--ink)}
+html[data-theme="dark"] .search input::placeholder{color:#8995a4}
+html[data-theme="dark"] .icon-btn:hover{background:var(--brand);border-color:var(--brand);color:#10151c}
+html[data-theme="dark"] .count{background:var(--brand);color:#10151c}
+html[data-theme="dark"] .benefit{border-color:#303b49}
+html[data-theme="dark"] .benefit i,
+html[data-theme="dark"] .category i{background:#30272a;color:#ff967e}
+html[data-theme="dark"] .benefit small,
+html[data-theme="dark"] .category small,
+html[data-theme="dark"] .sub{color:#a6b0bd}
+html[data-theme="dark"] .kicker{color:#ff9a82}
+html[data-theme="dark"] .filter{color:#c8d0da}
+html[data-theme="dark"] .filter.active,
+html[data-theme="dark"] .filter:hover{background:var(--brand);border-color:var(--brand);color:#10151c}
+html[data-theme="dark"] .photo{background:#252e39}
+html[data-theme="dark"] .tag{background:#303a47;color:#f1f4f7}
+html[data-theme="dark"] .tag.sale{background:var(--brand);color:#10151c}
+html[data-theme="dark"] .wish{background:rgba(25,33,44,.94);color:#d7dee7}
+html[data-theme="dark"] .wish.on{color:#ff967e}
+html[data-theme="dark"] .cat,
+html[data-theme="dark"] .rating span,
+html[data-theme="dark"] .old{color:#a6b0bd}
+html[data-theme="dark"] .price{color:#f5f7fa}
+html[data-theme="dark"] .add{background:#252f3b;border-color:#394655;color:#f1f4f7}
+html[data-theme="dark"] .add:hover{background:var(--brand);border-color:var(--brand);color:#10151c}
+html[data-theme="dark"] .deal{background:#202c2b}
+html[data-theme="dark"] .deal-copy p{color:#c4cec8}
+html[data-theme="dark"] .deal-price{color:#f4f7f4}
+html[data-theme="dark"] .deal-price del{color:#a6b0bd}
+html[data-theme="dark"] .time{background:#303d38;color:#f1f4f7}
+html[data-theme="dark"] .review blockquote{color:#c4ccd5}
+html[data-theme="dark"] .newsletter{background:#080d13;border:1px solid #293441}
+html[data-theme="dark"] .newsletter input{background:#1b2530;border-color:#3b4857;color:#f1f4f7}
+html[data-theme="dark"] .newsletter input::placeholder{color:#9aa5b2}
+html[data-theme="dark"] .footer-about p,
+html[data-theme="dark"] .footer-col a,
+html[data-theme="dark"] .footer-bottom{color:#a6b0bd}
+html[data-theme="dark"] .footer-bottom{border-color:#303b49}
+html[data-theme="dark"] .mobile-nav{background:#171f29;border-color:#303b49}
+html[data-theme="dark"] .mobile-nav a{color:#e1e7ee}
+html[data-theme="dark"] .empty{background:#1a222d;border-color:#303b49;color:#b8c2ce}
+html[data-theme="dark"] .toast{background:#f1f4f7;color:#10151c}
+html[data-theme="dark"] :focus-visible{outline-color:#ff9a82}
+html[data-theme="dark"] .hero-panel:before{background-image:linear-gradient(90deg,rgba(5,12,15,.92),rgba(5,12,15,.58) 48%,rgba(5,12,15,.14)),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88")}
+html[data-theme="dark"] .editorial-card:after{background:linear-gradient(0deg,rgba(5,12,15,.88),rgba(5,12,15,.05) 76%)}
+html[data-theme="dark"] .brand em{color:#ff9a82}
+html[data-theme="dark"] .brand i{background:#f0785f;color:#10151c}
+html[data-theme="dark"] #themeToggle{border-color:#596575;background:#26313e;color:#ffd27a}
+@media(prefers-reduced-motion:no-preference){
+ body,header,.category,.product,.review,.icon-btn,.filter,.add,.newsletter,.search{transition:background-color .22s ease,color .22s ease,border-color .22s ease,box-shadow .22s ease}
+}
+
 </style>
 </head>
 <body>
@@ -224,7 +297,7 @@ let seconds=24*60*60;function tick(){document.getElementById("hours").textConten
 const themeToggle=document.getElementById("themeToggle");
 const savedTheme=localStorage.getItem("nexusshop-theme");
 const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
-function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
+function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";themeToggle.setAttribute("aria-pressed",String(dark));document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
 document.getElementById("year").textContent=new Date().getFullYear();renderCategories();renderProducts();
