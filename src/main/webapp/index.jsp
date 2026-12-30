@@ -272,6 +272,13 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
 </head>
 <body>
 <div class="announcement">WELCOME OFFER — <b>GET 70% OFF</b> YOUR FIRST ORDER</div>
+<section class="first-order-offer" aria-label="First order offer">
+  <div class="container first-order-inner">
+    <div class="offer-mark"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
+    <div class="offer-copy"><span class="offer-kicker">A WELCOME GIFT FROM NEXUSSHOP</span><h2>Enjoy <strong>70% OFF</strong> your first order</h2><p>Your first order deserves something special. Discover your favourites and save big at checkout.</p></div>
+    <a class="btn offer-btn" href="#products">Shop the offer <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</section>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
@@ -280,13 +287,7 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
 </div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav></header>
 <main id="top">
 <section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow">THE GOOD THINGS EDIT · 2026</span><h1>Find your<br>next <span>favourite.</span></h1><p>Thoughtful finds, everyday icons and little luxuries. Explore a collection made to make the everyday feel a little more special.</p><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><div class="hero-note">✦ &nbsp; Loved by <strong>12k+ happy shoppers</strong></div></div></div></div></section>
-<section class="first-order-offer" aria-label="First order offer">
-  <div class="container first-order-inner">
-    <div class="offer-mark"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
-    <div class="offer-copy"><span class="offer-kicker">A WELCOME GIFT FROM NEXUSSHOP</span><h2>Enjoy <strong>70% OFF</strong> your first order</h2><p>Your first order deserves something special. Discover your favourites and save big at checkout.</p></div>
-    <a class="btn offer-btn" href="#products">Shop the offer <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-  </div>
-</section>
+
 <div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>Your details stay safe</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><span class="kicker">A WORLD OF GOOD FINDS</span><h2>Shop by category</h2><p class="sub">A little inspiration for whatever you're into.</p></div><a class="link" href="#products">Explore all →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><span class="kicker">PICKED FOR YOU</span><h2>The latest & greatest</h2><p class="sub">Good design, great quality, and pieces you'll reach for again.</p></div><a class="link" href="#products" id="clearFilters">See everything →</a></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All finds</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Tech">Tech</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home">Home</button></div><select class="sort" id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="products" id="productGrid" aria-live="polite"></div></div></section>
