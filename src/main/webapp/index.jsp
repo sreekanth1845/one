@@ -242,16 +242,16 @@ html[data-theme="dark"] #themeToggle{border-color:#596575;background:#26313e;col
 }
 
 
-/* First-order welcome offer */
+/* First-order 70% welcome offer */
 .first-order-offer{padding:8px 0 4px}
-.first-order-inner{display:flex;align-items:center;gap:20px;padding:23px 30px;border-radius:18px;background:linear-gradient(115deg,#f4dfcf 0%,#f8eee3 55%,#f0d7c6 100%);border:1px solid #e9cbb7}
+.first-order-inner{display:flex;align-items:center;gap:24px;padding:30px 34px;border-radius:20px;background:linear-gradient(115deg,#f4dfcf 0%,#f8eee3 55%,#f0d7c6 100%);border:1px solid #e9cbb7;box-shadow:0 18px 48px rgba(117,62,43,.12)}
 .offer-mark{flex:0 0 52px;width:52px;height:52px;border-radius:16px;background:#fff8f1;color:#b64c35;display:grid;place-items:center;font-size:21px}
 .offer-copy{flex:1}
-.offer-kicker{font-size:9px;letter-spacing:.16em;font-weight:800;color:#9b503d}
-.offer-copy h2{margin:3px 0 2px;font:800 clamp(20px,2.5vw,29px)/1.2 Manrope,sans-serif;letter-spacing:-.8px;color:#33231e}
-.offer-copy h2 strong{color:#b84430}
-.offer-copy p{margin:0;color:#765f55;font-size:11px}
-.offer-btn{flex:0 0 auto;background:#b84430;color:#fff}
+.offer-kicker{font-size:10px;letter-spacing:.19em;font-weight:800;color:#9b503d}
+.offer-copy h2{margin:3px 0 5px;font:800 clamp(30px,4.4vw,52px)/1.08 Manrope,sans-serif;letter-spacing:-1.8px;color:#33231e;text-wrap:balance}
+.offer-copy h2 strong{display:inline-block;color:#b84430;font-size:1.2em;text-shadow:0 3px 0 rgba(184,68,48,.10)}
+.offer-copy p{margin:0;color:#765f55;font-size:13px;line-height:1.65}
+.offer-btn{flex:0 0 auto;background:#b84430;color:#fff;padding:16px 24px;font-size:12px;box-shadow:0 8px 20px rgba(184,68,48,.22)}
 .offer-btn:hover{background:#8f3525}
 html[data-theme="dark"] .first-order-inner{background:linear-gradient(115deg,#33231f,#29232a 58%,#252b32);border-color:#514047}
 html[data-theme="dark"] .offer-mark{background:#49302d;color:#ff9b82}
@@ -263,7 +263,7 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
  .first-order-inner{padding:19px;gap:13px;flex-wrap:wrap;border-radius:15px}
  .offer-mark{width:44px;height:44px;flex-basis:44px;font-size:18px}
  .offer-copy{flex:1 1 calc(100% - 60px)}
- .offer-copy h2{font-size:22px}
+ .offer-copy h2{font-size:clamp(29px,8vw,39px)}
  .offer-copy p{font-size:10px}
  .offer-btn{margin-left:57px}
 }
@@ -271,7 +271,7 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
 </style>
 </head>
 <body>
-<div class="announcement">A LITTLE SOMETHING EXTRA — <b>FREE SHIPPING</b> ON YOUR FIRST ORDER</div>
+<div class="announcement">WELCOME OFFER — <b>GET 70% OFF</b> YOUR FIRST ORDER</div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
@@ -283,7 +283,7 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
 <section class="first-order-offer" aria-label="First order offer">
   <div class="container first-order-inner">
     <div class="offer-mark"><i class="fa-solid fa-gift" aria-hidden="true"></i></div>
-    <div class="offer-copy"><span class="offer-kicker">A WELCOME GIFT FROM NEXUSSHOP</span><h2>Enjoy <strong>50% OFF</strong> your first order</h2><p>Make your first find even sweeter. Shop your favourites and enjoy a special welcome offer.</p></div>
+    <div class="offer-copy"><span class="offer-kicker">A WELCOME GIFT FROM NEXUSSHOP</span><h2>Enjoy <strong>70% OFF</strong> your first order</h2><p>Your first order deserves something special. Discover your favourites and save big at checkout.</p></div>
     <a class="btn offer-btn" href="#products">Shop the offer <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
   </div>
 </section>
@@ -293,7 +293,7 @@ html[data-theme="dark"] .offer-copy p{color:#c8b8b1}
 <section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
 <section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>A little tech.<br>A lot of magic.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
 <section class="section" id="reviews"><div class="container"><div class="section-head"><div><span class="kicker">KIND WORDS</span><h2>Good things get shared.</h2><p class="sub">A few notes from the NexusShop community.</p></div></div><div class="reviews"><article class="review"><div class="stars">★★★★★</div><blockquote>“Beautifully curated products and a really smooth shopping experience. My new favourite place to browse.”</blockquote><div class="person">Olivia Bennett<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“The quality exceeded my expectations. Everything arrived quickly and felt thoughtfully packaged.”</blockquote><div class="person">James Wilson<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“Easy to find what I needed, lovely design, and genuinely helpful service. I'll definitely be back.”</blockquote><div class="person">Sophia Carter<small>Verified customer</small></div></article></div></div></section>
-<section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">Stay connected with us</span><h2>Stay in the know.</h2><p>Fresh finds, thoughtful ideas and a 50% welcome offer on your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
+<section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">Stay connected with us</span><h2>Stay in the know.</h2><p>Fresh finds, thoughtful ideas and a 70% welcome offer on your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
 </main>
 <footer><div class="container"><div class="footer-grid"><div class="footer-about"><a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a><p>Good finds for good days. Discover thoughtful essentials, everyday favourites and a little inspiration for wherever life takes you.</p></div><div class="footer-col"><b>Explore</b><a href="#products">New arrivals</a><a href="#categories">Categories</a><a href="#deals">Special offers</a><a href="#story">Our edit</a></div><div class="footer-col"><b>Customer care</b><a href="#reviews">Reviews</a><a href="#top">Shipping & delivery</a><a href="#top">Returns & exchanges</a><a href="#top">Contact us</a></div><div class="footer-col"><b>Say hello</b><a href="mailto:hello@nexusshop.example">hello@nexusshop.example</a><a href="#top">Monday – Friday</a><a href="#top">9:00 AM – 6:00 PM</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> NexusShop. All good things reserved.</span><span>Made for the everyday.</span></div></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
